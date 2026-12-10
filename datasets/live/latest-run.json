@@ -5,19 +5,19 @@
     "vertices": 759
   },
   "audit": {
-    "analysis_input_sha256": "ADBD43F29C0FF7141CDE41FFD0264FCC440360C181F718E57852BA4861894E7C",
-    "created_at": "2026-12-08T22:09:14.670697+00:00",
-    "record_file": "20261208T220915Z_equities.graphml_6ea99ddf507e.json",
-    "run_id": "6ea99ddf507e45139939d075f3482e50",
-    "runtime_seconds": 0.6047790009999972,
+    "analysis_input_sha256": "1D6AEF6E2ABA7B3812FD931B32B56D263F74AA8E321BDF4A0C21B2C7B6D94A91",
+    "created_at": "2026-12-10T01:12:17.677873+00:00",
+    "record_file": "20261210T011218Z_equities.graphml_26c658517619.json",
+    "run_id": "26c658517619420c8d2a3c39c60923f5",
+    "runtime_seconds": 0.7469087629999649,
     "software_version": "0.3.0"
   },
   "coverage": {
     "definition": "selected importance / total importance",
-    "importance_fraction": 0.8450525070353588,
-    "selected_importance": 257031337.3849215,
-    "selected_vertices": 68,
-    "total_importance": 304160197.437491,
+    "importance_fraction": 0.851765800520543,
+    "selected_importance": 259347569.46766388,
+    "selected_vertices": 71,
+    "total_importance": 304482252.4092512,
     "total_vertices": 759
   },
   "execution": {
@@ -149,14 +149,14 @@
   "strategy": "Path-greedy",
   "subgraphs": [
     {
-      "g_value": 69206927.1307136,
+      "g_value": 69283909.31131403,
       "nodes": [
         "SSE_Composite_Index"
       ],
       "root": "SSE_Composite_Index"
     },
     {
-      "g_value": 56207044.514425345,
+      "g_value": 56241955.04329979,
       "nodes": [
         "Alcoholic_Beverages",
         "Condiments_and_Dairy",
@@ -170,12 +170,15 @@
       "root": "SSE_Cons_Staples"
     },
     {
-      "g_value": 18573409.437494334,
+      "g_value": 18727912.557387486,
       "nodes": [
         "Advanced_Computing",
+        "Advanced_Micro_Fabrication_Equipment_Inc_China",
         "Cambricon_Technologies_Corporation_Limited",
         "Chip_Design",
+        "GigaDevice_Semiconductor_Beijing_Inc",
         "Hygon_Information_Technology_Co_Ltd",
+        "Montage_Technology_Co_Ltd",
         "Piotech_Inc",
         "SSE_Info_technology",
         "Semiconductor_Manufacturing"
@@ -183,7 +186,7 @@
       "root": "SSE_Info_technology"
     },
     {
-      "g_value": 15320790.426946959,
+      "g_value": 15305584.760883693,
       "nodes": [
         "Anhui_Zhongding_Sealing_Parts_Co_Ltd",
         "Contemporary_Amperex_Technology_Co_Ltd",
@@ -207,7 +210,7 @@
       "root": "SZSE_Fundamental_200_Index"
     },
     {
-      "g_value": 7702557.632889069,
+      "g_value": 7681822.873163736,
       "nodes": [
         "Chemical_Pharmaceuticals",
         "Medical_Devices",
@@ -219,7 +222,7 @@
       "root": "SSE_Health_Care"
     },
     {
-      "g_value": 4858202.768113383,
+      "g_value": 4860603.953277414,
       "nodes": [
         "SSE_Materials",
         "Steel_and_Nonferrous_Metals"
@@ -227,14 +230,14 @@
       "root": "SSE_Materials"
     },
     {
-      "g_value": 4314895.951956465,
+      "g_value": 4318519.654321118,
       "nodes": [
         "SSE_Cons_Disc"
       ],
       "root": "SSE_Cons_Disc"
     },
     {
-      "g_value": 3217962.364943019,
+      "g_value": 3220664.5311315823,
       "nodes": [
         "China_Mobile_Limited",
         "Communications_and_Networks"
@@ -242,7 +245,7 @@
       "root": "Communications_and_Networks"
     },
     {
-      "g_value": 3114385.8552990314,
+      "g_value": 3124741.051945045,
       "nodes": [
         "Integrated_Financial_Holdings",
         "Large_Banks",
@@ -252,14 +255,14 @@
       "root": "SSE_Financials"
     },
     {
-      "g_value": 2974480.489047857,
+      "g_value": 2977632.536090228,
       "nodes": [
         "SSE_Communication_Services"
       ],
       "root": "SSE_Communication_Services"
     },
     {
-      "g_value": 2558345.375863329,
+      "g_value": 2559425.1999478852,
       "nodes": [
         "Automobiles_and_Tires",
         "Chongqing_Sokon_Industry_Group_Stock_Co_Ltd",
@@ -268,7 +271,7 @@
       "root": "Automobiles_and_Tires"
     },
     {
-      "g_value": 2274843.728212196,
+      "g_value": 2279436.703608821,
       "nodes": [
         "Pharmaceutical_Platforms",
         "WuXi_AppTec_Co_Ltd"
@@ -276,7 +279,7 @@
       "root": "Pharmaceutical_Platforms"
     },
     {
-      "g_value": 2140434.0539165614,
+      "g_value": 2142279.1014966005,
       "nodes": [
         "Beijing_Kingsoft_Office_Software_Inc",
         "Software_Platforms"
@@ -284,21 +287,21 @@
       "root": "Software_Platforms"
     },
     {
-      "g_value": 1898037.6736242503,
+      "g_value": 1899824.8049754496,
       "nodes": [
         "SSE_Industrials"
       ],
       "root": "SSE_Industrials"
     },
     {
-      "g_value": 1690777.8725199997,
+      "g_value": 1691402.13424,
       "nodes": [
         "BYD_Company_Limited"
       ],
       "root": "BYD_Company_Limited"
     },
     {
-      "g_value": 1599501.3458793613,
+      "g_value": 1607051.2606632202,
       "nodes": [
         "Electric_Power_Energy",
         "SSE_Utilities"
@@ -306,7 +309,7 @@
       "root": "SSE_Utilities"
     },
     {
-      "g_value": 1519424.5024258336,
+      "g_value": 1525053.1210072252,
       "nodes": [
         "Chemicals_and_New_Materials",
         "Wanhua_Chemical_Group_Co_Ltd"
@@ -314,14 +317,14 @@
       "root": "Chemicals_and_New_Materials"
     },
     {
-      "g_value": 1510048.29825,
+      "g_value": 1510952.9047500002,
       "nodes": [
         "Eastroc_Beverage_Group_Co_Ltd"
       ],
       "root": "Eastroc_Beverage_Group_Co_Ltd"
     },
     {
-      "g_value": 1497780.1036538703,
+      "g_value": 1501188.7732690945,
       "nodes": [
         "BeiGene_Ltd",
         "Biopharmaceuticals"
@@ -329,7 +332,7 @@
       "root": "Biopharmaceuticals"
     },
     {
-      "g_value": 1420781.9908086953,
+      "g_value": 1422033.912732302,
       "nodes": [
         "Beijing_Roborock_Technology_Co_Ltd",
         "Home_Appliances_and_Digital"
@@ -337,6 +340,6 @@
       "root": "Home_Appliances_and_Digital"
     }
   ],
-  "summary_file": "20261208T220915Z_equities.graphml_6ea99ddf507e_summary_edges.txt",
+  "summary_file": "20261210T011218Z_equities.graphml_26c658517619_summary_edges.txt",
   "ts_key": "d0"
 }
