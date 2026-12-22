@@ -5,19 +5,19 @@
     "vertices": 759
   },
   "audit": {
-    "analysis_input_sha256": "1CAA0EFD58E39D129452F06324BCA3AB713591FC5490FEEDFA63CBDD4E12E172",
-    "created_at": "2026-12-21T20:02:06.474904+00:00",
-    "record_file": "20261221T200207Z_equities.graphml_1c52a089deda.json",
-    "run_id": "1c52a089deda488b971aac2bfcff889f",
-    "runtime_seconds": 0.7926219960000367,
+    "analysis_input_sha256": "795467617FE5E9C220AAB654F9F3985B9ED352BB8D854E9A2FE69C1C7758ECAB",
+    "created_at": "2026-12-22T17:46:17.054833+00:00",
+    "record_file": "20261222T174617Z_equities.graphml_d987d91ac845.json",
+    "run_id": "d987d91ac845471aaa0a6b212aee859e",
+    "runtime_seconds": 0.6199841879999894,
     "software_version": "0.3.0"
   },
   "coverage": {
     "definition": "selected importance / total importance",
-    "importance_fraction": 0.8586452787389837,
-    "selected_importance": 263652877.37648585,
-    "selected_vertices": 72,
-    "total_importance": 307056806.6986748,
+    "importance_fraction": 0.8586408735330546,
+    "selected_importance": 263925931.09072316,
+    "selected_vertices": 71,
+    "total_importance": 307376388.9258446,
     "total_vertices": 759
   },
   "execution": {
@@ -149,14 +149,14 @@
   "strategy": "Path-greedy",
   "subgraphs": [
     {
-      "g_value": 69898585.96130754,
+      "g_value": 69975362.86005165,
       "nodes": [
         "SSE_Composite_Index"
       ],
       "root": "SSE_Composite_Index"
     },
     {
-      "g_value": 56379422.565561324,
+      "g_value": 56404115.9145581,
       "nodes": [
         "Alcoholic_Beverages",
         "Chongqing_Brewery_Co_Ltd",
@@ -171,7 +171,7 @@
       "root": "SSE_Cons_Staples"
     },
     {
-      "g_value": 18940419.03472362,
+      "g_value": 18976527.11418223,
       "nodes": [
         "Advanced_Computing",
         "Advanced_Micro_Fabrication_Equipment_Inc_China",
@@ -187,10 +187,9 @@
       "root": "SSE_Info_technology"
     },
     {
-      "g_value": 14550201.130204048,
+      "g_value": 14540590.194510257,
       "nodes": [
         "Contemporary_Amperex_Technology_Co_Ltd",
-        "Guangxi_Liugong_Machinery_Co_Ltd",
         "Hengdian_Group_DMEGC_Magnetics_Co_Ltd",
         "SZSE_Fundamental_200_Index",
         "SZSE_Midstream",
@@ -202,7 +201,7 @@
       "root": "SZSE_Fundamental_200_Index"
     },
     {
-      "g_value": 7395733.000357586,
+      "g_value": 7369618.812411591,
       "nodes": [
         "Chemical_Pharmaceuticals",
         "SSE_Health_Care",
@@ -212,14 +211,14 @@
       "root": "SSE_Health_Care"
     },
     {
-      "g_value": 5342722.75,
+      "g_value": 5347558.43,
       "nodes": [
         "SZSE_Downstream"
       ],
       "root": "SZSE_Downstream"
     },
     {
-      "g_value": 4893713.977107977,
+      "g_value": 4898608.493069397,
       "nodes": [
         "SSE_Materials",
         "Steel_and_Nonferrous_Metals"
@@ -227,7 +226,7 @@
       "root": "SSE_Materials"
     },
     {
-      "g_value": 4630298.317008498,
+      "g_value": 4637931.88559547,
       "nodes": [
         "China_Mobile_Limited",
         "Communications_and_Networks",
@@ -246,14 +245,14 @@
       "root": "SSE_Communication_Services"
     },
     {
-      "g_value": 4348232.176241193,
+      "g_value": 4351994.541120952,
       "nodes": [
         "SSE_Cons_Disc"
       ],
       "root": "SSE_Cons_Disc"
     },
     {
-      "g_value": 3194651.8422468253,
+      "g_value": 3199797.57869254,
       "nodes": [
         "Integrated_Financial_Holdings",
         "Large_Banks",
@@ -263,7 +262,7 @@
       "root": "SSE_Financials"
     },
     {
-      "g_value": 2568524.5464258394,
+      "g_value": 2569872.6944937576,
       "nodes": [
         "Automobiles_and_Tires",
         "Chongqing_Sokon_Industry_Group_Stock_Co_Ltd",
@@ -272,7 +271,7 @@
       "root": "Automobiles_and_Tires"
     },
     {
-      "g_value": 2315288.724000777,
+      "g_value": 2320137.765276936,
       "nodes": [
         "Pharmaceutical_Platforms",
         "WuXi_AppTec_Co_Ltd"
@@ -280,7 +279,7 @@
       "root": "Pharmaceutical_Platforms"
     },
     {
-      "g_value": 2158319.5146179437,
+      "g_value": 2160014.586070613,
       "nodes": [
         "Beijing_Kingsoft_Office_Software_Inc",
         "Software_Platforms"
@@ -288,21 +287,21 @@
       "root": "Software_Platforms"
     },
     {
-      "g_value": 1914121.024277544,
+      "g_value": 1915906.2339225227,
       "nodes": [
         "SSE_Industrials"
       ],
       "root": "SSE_Industrials"
     },
     {
-      "g_value": 1739918.1403299998,
+      "g_value": 1741421.4249299997,
       "nodes": [
         "Medical_Devices"
       ],
       "root": "Medical_Devices"
     },
     {
-      "g_value": 1707648.7070927406,
+      "g_value": 1719790.8718063242,
       "nodes": [
         "China_Yangtze_Power_Co_Ltd",
         "Electric_Power_Energy",
@@ -311,14 +310,14 @@
       "root": "SSE_Utilities"
     },
     {
-      "g_value": 1696505.4673599997,
+      "g_value": 1697151.2849599998,
       "nodes": [
         "BYD_Company_Limited"
       ],
       "root": "BYD_Company_Limited"
     },
     {
-      "g_value": 1558425.9552945078,
+      "g_value": 1560056.590972041,
       "nodes": [
         "Chemicals_and_New_Materials",
         "Wanhua_Chemical_Group_Co_Ltd"
@@ -326,7 +325,7 @@
       "root": "Chemicals_and_New_Materials"
     },
     {
-      "g_value": 1525348.7125227998,
+      "g_value": 1527076.415577959,
       "nodes": [
         "BeiGene_Ltd",
         "Biopharmaceuticals"
@@ -334,13 +333,13 @@
       "root": "Biopharmaceuticals"
     },
     {
-      "g_value": 1518289.89825,
+      "g_value": 1519174.5825,
       "nodes": [
         "Eastroc_Beverage_Group_Co_Ltd"
       ],
       "root": "Eastroc_Beverage_Group_Co_Ltd"
     }
   ],
-  "summary_file": "20261221T200207Z_equities.graphml_1c52a089deda_summary_edges.txt",
+  "summary_file": "20261222T174617Z_equities.graphml_d987d91ac845_summary_edges.txt",
   "ts_key": "d0"
 }
